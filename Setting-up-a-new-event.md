@@ -23,4 +23,6 @@ Boa.py init database
 Boa.py test
 ```
 
-- Furthermore you might want to [customimze](Customization) the templates used for email confirmation and invoice generation.
+- You might want to [customimze](Customization) the templates used for email confirmation and invoice generation.
+
+- The registration web page contains a link to `terms_and_conditions.pdf`. This file is not included and should be added to the instance static directory (`myconference/static`).
