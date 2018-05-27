@@ -1,5 +1,3 @@
-# Embed Webpages with iframes
-
 The endpoints may be embedded into an existing conference website using iframes. This is mainly of interest for Registration and Abstract Submission. To automatically match the iframe's height, some javascript is required, e.g.:
 
 ```
