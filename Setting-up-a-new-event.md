@@ -22,3 +22,5 @@ Boa.py init database
 ```bash
 Boa.py test
 ```
+
+- Furthermore you might want to [customimze](Customization) the templates used for email confirmation and invoice generation.
